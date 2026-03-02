@@ -1,7 +1,7 @@
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 var firebaseConfig = {
-    apiKey: "***REMOVED_API_KEY***",
+    apiKey: "AIzaSyBgc6_L2q9S7ie0dGIIXTafM1gBg0EBhCU",
     authDomain: "flip-makers.firebaseapp.com",
     databaseURL: "https://flip-makers.firebaseio.com",
     projectId: "flip-makers",
