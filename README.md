@@ -1,17 +1,19 @@
-<div align="center">
+# flipmakers-comingback
 
-# Flipmakers Comingback
+Flipmakers Comingback
 
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
-</div>
+## About
+
+📦 **Project** built with CSS.
+
+<!-- 
+  Add a demo GIF here:
+  ![Demo](demo.gif)
+-->
+
 
 ---
 
-## Quick Start
-
-```bash
-git clone https://github.com/stussysenik/flipmakers-comingback.git
-cd flipmakers-comingback
-```
+*Built by [@stussysenik](https://github.com/stussysenik)*
